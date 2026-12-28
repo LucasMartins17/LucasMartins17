@@ -1,150 +1,52 @@
+<a href="https://portifolio-lm-seven.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/lucas-static.png"><img src="assets/lucas.svg" width="100%" alt="Lucas Martins — Full Stack Developer &amp; Product Builder"></picture></a>
 
-<div align="center">
+**[Portfolio](https://portifolio-lm-seven.vercel.app/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/lucas-martins-elias-de-oliveira)** &nbsp; · &nbsp; [Português](README.pt-BR.md)
 
-# Lucas Martins
+I’m **Lucas Martins**, a full-stack developer from Brazil and co-founder of **Outpost Group**. I build web apps, connect business systems and work on computer vision that runs on a phone.
 
-### Full Stack Developer & Product Builder
+## InkVault · Reading comics on a phone
 
-**Software Engineering · Artificial Intelligence · Automation · Cloud**
+I kept having to pinch, zoom and pan across PDF pages just to follow a conversation. So I built a reader that shows the whole panel, then brings each speech bubble into focus.
 
-Building software. Connecting systems. Solving real-world problems.
+[![The same comic page in InkVault, from the original artwork to five detected bubbles and one transparent cutout](assets/inkvault-en.jpg)](https://portifolio-lm-seven.vercel.app/work/inkvault)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_my_work-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-lm-seven.vercel.app/)
+- **Finding dialogue.** A Web Worker analyzes the page rendered by PDF.js and groups letter shapes into lines, even on scanned pages.
+- **Cutting out a bubble.** Taps tell the editor what to keep or remove. An optional MagicTouch neural network refines the selection on the device.
+- **Learning from corrections.** With learning enabled, a local k-NN classifier uses saved examples to recover similar dialogue later in the same issue.
 
-</div>
+[**Try InkVault**](https://ink-vault-chi.vercel.app/) &nbsp; · &nbsp; [Explore the eight-scene demo](https://portifolio-lm-seven.vercel.app/work/inkvault)
 
----
+## More projects
 
-## 01 — About me
+<a href="https://portifolio-lm-seven.vercel.app/work/elova"><img src="assets/elova.png" width="49%" alt="ELOVA"></a> <a href="https://portifolio-lm-seven.vercel.app/work/pocket-trainer"><img src="assets/pocket-trainer.png" width="49%" alt="Pocket Trainer"></a>
 
-I'm a Full Stack Developer from Brazil, passionate about building digital products, integrating systems and solving real-world problems through technology.
+**[ELOVA](https://portifolio-lm-seven.vercel.app/work/elova)** connects companies with surplus goods to nonprofits that can use them, from listing an item to confirming delivery.
 
-My interests go beyond writing code. I enjoy combining software development, artificial intelligence, automation and product thinking to create meaningful solutions.
+🏅 We presented ELOVA as **Campo Justo** at the 19th MIiT at **FATEC Itapetininga** in 2026. The project earned an **honorable mention** for Best Abstract in Systems Analysis and Development.
 
-- 🎓 Systems Analysis and Development at FATEC Itapetininga.
-- 💻 Technical degree in Informatics at IFSP.
-- 🚀 Co-founder and Full Stack Developer at Outpost Group.
-- ☁️ Former AWS Cloud Data Engineering intern at Compass UOL.
-- 🏆 Honorable Mention at the 19th MIiT.
-- 🎯 Open to Junior Full Stack Developer opportunities.
+**[Pocket Trainer](https://portifolio-lm-seven.vercel.app/work/pocket-trainer)** adjusts a running plan based on goals, training history and how hard each session felt.
 
----
+**Resolve Campus** is an academic prototype for campus maintenance requests. I used Flask and MongoDB to track changes, handle concurrent edits and build a dashboard with synthetic data.
 
-## 02 — Technology stack
+## GitHub activity
 
-### Frontend
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-en-static.svg"><img src="assets/activity-en.svg" width="100%" alt="Daily GitHub contributions and weekly totals over the past 12 months"></picture>
 
-![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Vite](https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=646CFF)
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6)
+## Experience & education
 
-### Backend
+- **Outpost Group · Co-founder & Full Stack Developer** — I connect conversational AI and the official WhatsApp API to CRM and ERP systems, with handoffs to human agents.
+- **Independent developer** — I build web applications, REST APIs and integrations for clients.
+- **Compass UOL · Former AWS Cloud Data Engineering intern** — I worked with cloud computing and data engineering on AWS.
 
-![Node.js](https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=node.js&logoColor=5FA04E)
-![Java](https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=F89820)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-18181B?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3776AB)
-![Flask](https://img.shields.io/badge/Flask-18181B?style=for-the-badge&logo=flask&logoColor=white)
+I study Systems Analysis and Development at **FATEC Itapetininga** and hold a technical diploma in Informatics from **IFSP**.
 
-### Database & Cloud
+## Tools I use
 
-![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![SQL](https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
-![AWS](https://img.shields.io/badge/Amazon_Web_Services-18181B?style=for-the-badge&logoColor=FF9900)
-![Vercel](https://img.shields.io/badge/Vercel-18181B?style=for-the-badge&logo=vercel&logoColor=white)
-
-### AI & Automation
-
-![OpenAI](https://img.shields.io/badge/OpenAI_API-18181B?style=for-the-badge&logo=openai&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-18181B?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_API-18181B?style=for-the-badge&logo=whatsapp&logoColor=25D366)
-![REST API](https://img.shields.io/badge/REST_APIs-18181B?style=for-the-badge)
-
-### Development tools
-
-![Git](https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)
+**Web** &nbsp; `React` `TypeScript` `Next.js` `Vite`<br>
+**Backend & data** &nbsp; `Node.js` `Java` `Spring Boot` `Python` `Flask` `SQL` `MongoDB`<br>
+**AI & automation** &nbsp; `MediaPipe` `OpenAI API` `n8n` `WhatsApp API`<br>
+**Delivery** &nbsp; `AWS` `Vercel` `Git` `Playwright`
 
 ---
 
-## 03 — Selected projects
-
-### Resolve Campus
-
-Full Stack academic platform for managing and analyzing campus maintenance and infrastructure requests.
-
-**Key features:**
-
-- Complete CRUD operations.
-- Interactive dashboard and operational indicators.
-- REST API and MongoDB integration.
-- Aggregation pipelines for data analysis.
-- Record history and optimistic concurrency control.
-- Responsive web interface.
-
-**Stack:** Python · Flask · MongoDB · JavaScript · HTML · CSS
-
-*Academic prototype with synthetic data. Currently evolving.*
-
-### Campo Justo
-
-A technology project focused on innovation and social impact.
-
-🏆 **Honorable Mention — Best Abstract in Systems Analysis and Development**
-
-19th Mostra de Ideias Transformadoras e Iniciação Científico-Tecnológica — FATEC Itapetininga, 2026.
-
-*Full project reveal coming soon.*
-
----
-
-## 04 — Professional experience
-
-### Outpost Group
-
-**Co-founder & Full Stack Developer**
-
-Development of AI-powered business automation solutions, connecting conversational AI, the official WhatsApp API, CRM/ERP systems and human-assisted customer service workflows.
-
-**Technologies:** React · Vite · n8n · OpenAI API · WhatsApp API
-
-### Independent Developer
-
-**Full Stack Developer**
-
-Development of web applications, REST APIs, system integrations and automation solutions for clients.
-
-### Compass UOL
-
-**AWS Cloud Data Engineering Internship**
-
-Practical learning in cloud computing, data engineering and AWS technologies.
-
----
-
-## 05 — Engineering mindset
-
-- Understand the problem before designing the solution.
-- Use artificial intelligence as a tool, not a replacement for engineering fundamentals.
-- Build maintainable software with clear architecture.
-- Connect technology with real user and business needs.
-- Keep learning, experimenting and improving.
-
----
-
-## 06 — Connect with me
-
-[![Portfolio](https://img.shields.io/badge/Visit_my_portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-lm-seven.vercel.app/)
-
----
-
-<div align="center">
-
-### Think beyond code. Build with purpose.
-
-*Always learning. Always building.*
-
-</div>
+**Open to junior full-stack roles.** [Let’s talk on LinkedIn](https://www.linkedin.com/in/lucas-martins-elias-de-oliveira)
