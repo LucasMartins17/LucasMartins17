@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1177" height="380" viewBox="0 0 1177 380" role="img" aria-label="229 contributions" font-family="Arial, sans-serif" font-weight="600">
+<svg xmlns="http://www.w3.org/2000/svg" width="1177" height="380" viewBox="0 0 1177 380" role="img" aria-label="231 contributions" font-family="Arial, sans-serif" font-weight="600">
 <rect width="100%" height="100%" fill="#0a0a0a"/>
 <defs><clipPath id="grid"><rect x="79" y="108" width="1062" height="166"/></clipPath></defs>
 <path fill="#ff5917" d="M36 57l11-25h10L46 57Zm16 0 11-25h10L62 57Zm16 0 11-25h10L78 57Z"/>
-<text x="104" y="56" font-size="32" fill="white" text-anchor="start">229 contributions</text>
-<text x="461" y="55" font-size="25" fill="#ff783c" text-anchor="start">29 active days</text>
+<text x="104" y="56" font-size="32" fill="white" text-anchor="start">231 contributions</text>
+<text x="461" y="55" font-size="25" fill="#ff783c" text-anchor="start">30 active days</text>
 <text x="1137" y="54" font-size="21" fill="#ddd" text-anchor="end">28/12/2025 — 28/12/2026</text>
 <text x="63" y="158" font-size="17" fill="#c7c7ca" text-anchor="end">Mon</text>
 <text x="63" y="198" font-size="17" fill="#c7c7ca" text-anchor="end">Wed</text>
@@ -437,8 +437,8 @@
 <rect x="1102" y="243" width="16" height="16" rx="4" fill="#232329"/>
 <rect x="1102" y="320" width="16" height="1" rx="2" fill="#44444c"/>
 <rect x="1122" y="123" width="16" height="16" rx="4" fill="#232329"/>
-<rect x="1122" y="143" width="16" height="16" rx="4" fill="#232329"/>
-<rect x="1122" y="320" width="16" height="1" rx="2" fill="#44444c"/>
+<rect x="1122" y="143" width="16" height="16" rx="4" fill="#a43811"/>
+<rect x="1122" y="318" width="16" height="3" rx="2" fill="#ff5917"/>
 <text x="82" y="352" font-size="18" fill="#bcbcc4" text-anchor="start">Weekly total</text>
 <text x="941" y="352" font-size="18" fill="#bcbcc4" text-anchor="end">Less</text>
 <rect x="952" y="338" width="16" height="16" rx="4" fill="#232329"/>
